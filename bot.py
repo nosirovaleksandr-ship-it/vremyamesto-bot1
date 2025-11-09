@@ -13,7 +13,7 @@ TOKEN = os.getenv("8066083519:AAEhGsD_a9a_UGC-tgyC6i8LZ1lIKgnbErI")
 SHEET_ID = os.getenv("SHEET_ID")
 ADMIN_ID = int(os.getenv("2128942968"))
 
-bot = telebot.TeleBot(8066083519:AAEhGsD_a9a_UGC-tgyC6i8LZ1lIKgnbErI)
+bot = telebot.TeleBot("8066083519:AAEhGsD_a9a_UGC-tgyC6i8LZ1lIKgnbErI")
 
 # Подключение к Google Sheets
 if os.getenv("GOOGLE_CREDENTIALS"):
